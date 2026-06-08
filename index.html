@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>- Portifólio -</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<script>
+
+    function toggleMenu() {
+        document.getElementById("menu").classList.toggle("ativo");
+    }
+
+    function fecharMenu() {
+        document.getElementById("menu").classList.remove("ativo");
+    }
+    function toggleCertificados(){
+    document
+        .getElementById("certificados")
+        .classList.toggle("ativo");
+}
+</script>
+
+<body>
+    <header id="inicio">
+        <div>
+            <h2>Thales</h2>
+        </div>
+        <div class="links">
+            <div class="link" id="link2"><a href="documentos/curriculo.pdf" target="_blank">Currículo</a></div>
+            <div class="link" id="link1">
+                <a href="#" onclick="toggleMenu()">☰</a>
+
+                <div class="menu-dropdown" id="menu">
+                    <a href="#container" onclick="fecharMenu()">Apresentação</a>
+                    <a href="#habilidades" onclick="fecharMenu()">Competências</a>
+                    <a href="#secao3" onclick="fecharMenu()">Experiências</a>
+                    <a href="#container3" onclick="fecharMenu()">Vídeo</a>
+                </div>
+
+            </div>
+        </div>
+    </header>
+    <main>
+        <section id="capa">
+            <div>
+                <h1>Meu Portifólio</h1>
+                <h2>"Disciplina para aprender, <br>competência para realizar."</h2>
+
+                <a href="#container" class="btn-vermais">
+                    Ver mais
+                    <span>↓</span>
+                </a>
+            </div>
+
+            <div>
+                <img src="img/Capa.png" alt="">
+            </div>
+        </section>
+
+        <div id="container">
+            <section id="foto">
+                <img src="img/profissional2.png" alt="">
+            </section>
+            <section id="texto">
+                <h3>Bem-vindo</h3>
+                <p>Sou Thales, tenho 17 anos e atualmente atuo como Jovem Aprendiz na Karina Plásticos, onde também
+                    curso Técnico em Administração pelo SENAI Celso Charuri. Paralelamente, curso o Ensino Médio
+                    integrado ao Técnico em Informática no Instituto Federal de São Paulo - Campus Guarulhos.
+                    Tenho buscado desenvolver conhecimentos tanto na área administrativa quanto na tecnologia, unindo
+                    organização, análise de processos e raciocínio lógico para ampliar minha visão profissional. Durante
+                    essa trajetória, venho fortalecendo habilidades como responsabilidade, trabalho em equipe,
+                    comunicação, proatividade, adaptabilidade e gestão do tempo, conciliando diferentes rotinas de
+                    estudo e aprendizado profissional.</p>
+            </section>
+
+        </div>
+
+
+        <div id="habilidades">
+            <h1>Competências:</h1>
+            <div id="lista">
+                <h2>Soft Skills:</h2>
+                <p>Organização | Trabalho em equipe | Proatividade | Raciocínio lógico e analítico | Adaptabilidade</p>
+                <h2>Hard Skills:</h2>
+                <p>Exel intermediário | Html e css intermediários | linguagens de programação: JavaScript e PHP |
+                    leitura em inglês</p>
+
+
+            </div>
+
+        </div>
+        <div id="titulo">
+            <h1 id="secao3">Experiências</h1>
+        </div>
+
+
+
+        <section id="container2">
+            <div class="card">
+                <img src="img/karina.png" alt="">
+                <p><b>Aprendiz Karina Plásticos</b><br>Aprendiz jan de 2026 - São Paulo, Brasil</p>
+            </div>
+
+            <div class="card">
+                <img src="img/senai.jpg" alt="">
+                <p><b>Senai São Paulo</b> <br> Ensino Técnico, Administração</p>
+                <div class="menu-certificados">
+                    <button class="btn-certificado" onclick="toggleCertificados()">
+        Ver Certificados ▼
+    </button>
+
+    <div class="lista-certificados" id="certificados">
+        <a href="documentos/exel.pdf" target="_blank">Excel Básico</a>
+        <a href="documentos/economia.pdf" target="_blank">Fundamentos e Ações da Economia Circular</a>
+        <a href="documentos/ia.pdf" target="_blank">Ética na Inteligência Artificial</a>
+        <a href="documentos/seguranca.pdf" target="_blank">Segurança no Trabalho</a>
+    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="img/ifsp.jpg" alt="">
+                <p><b>Instituto Federal de Educação, Ciência e Tecnologia de São Paulo - IFSP</b> <br>Ensino Técnico,
+                    Information Technology</p>
+            </div>
+            <div class="card">
+                <img src="img/igrejaa.png" alt="">
+                <p><b>Trabalho Voluntário</b> <br>Projeto da igreja católica com objetivo de ajudar moradores de rua</p>
+            </div>
+            <div class="card">
+                <img src="img/obmep.jpg" alt="">
+                <p><b>OBMEP 2023</b> <br>Medalha de Prata Estadual e Bronze Nacional</p>
+            </div>
+        </section>
+
+        <section id="container3">
+            <div id="secaosinha">
+                <h2>Contato</h2>
+                <ul>
+                    <li>
+                        <p>Email: nasc.medeirosth@gmail.com</p>
+                    </li>
+                    <li>
+                        <p>WhatsApp: +55 (11) 96418-2038</p>
+                    </li>
+                    <li>
+                        <p><a href="https://www.linkedin.com/in/thales-medeiros-do-nascimento-88a649408"
+                                target="_blank">LinkedIn</a></p>
+                    </li>
+                    <li><a href="https://github.com/thales0202" target="_blank">GitHub</a></li>
+                </ul>
+            </div>
+
+
+            <video width="300" controls>
+                <source src="video/video3.mp4" type="video/mp4">
+                Seu navegador não suporta vídeos.
+            </video>
+
+        </section>
+
+
+    </main>
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-section">
+                <h2>Thales M. Nascimento</h2>
+                <p>
+                    Jovem Aprendiz | Técnico em Administração & Informática | Interesse em Tecnologia, Gestão e
+                    Desenvolvimento Profissional
+                </p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Links Rápidos</h3>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#container">Sobre</a></li>
+                    <li><a href="#habilidades">Competências</a></li>
+                    <li><a href="#secao3">Experiências</a></li>
+                    <li><a href="#container3">Vídeo</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contato</h3>
+                <p>Email: nasc.medeirosth@gmail.com</p>
+                <p>WhatsApp: +55 (11) 96418-2038</p>
+                <p>Guarulhos - SP, Brasil</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Redes Sociais</h3>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/thales-medeiros-do-nascimento-88a649408"
+                        target="_blank">LinkedIn</a>
+                    <a href="https://github.com/thales0202" target="_blank">GitHub</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Thales Medeiros do Nascimento. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
